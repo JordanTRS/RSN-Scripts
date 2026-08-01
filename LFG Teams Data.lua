@@ -1103,4 +1103,15 @@ Winnipeg = {
 			}
 		}
 	}
+},
+LB54 = {
+	Colors = {
+		Stadium = {
+			PrimaryPads = "#040405",
+			SecondaryPads = "#040405",
+			PressSeats = "#ad73ad",
+			GeneralSeats = "#5047a5",
+			Logo = "rbxassetid://85963279396664"
+		}
+	}
 }
