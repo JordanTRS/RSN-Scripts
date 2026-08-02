@@ -20,7 +20,7 @@ local module = {
 					GeneralSeats = "#",
 					Glass = "#",
 					Logo = "rbxassetid://104640562809754",
-					Endzone = "#08080A",
+					Endzone = "#9c3bdf",
 					EndzoneDecal = "rbxassetid://86690619614278",
 					EndzoneDecalLB = "rbxassetid://111623528665304"
 				},
